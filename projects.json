@@ -1,1 +1,150 @@
-[{"id": "1", "title": "Alpines Geschenkset", "category": "Laser & Gravur", "description": "Persönliche Gravuren mit alpinen Motiven auf Holz, Schiefer und Metall.", "images": ["p1-1.webp", "p1-2.webp", "p1-3.webp", "p1-4.webp"], "visible": true, "featured": true}, {"id": "2", "title": "Magnetwand", "category": "Möbel & Wohnen", "description": "Rustikales Holz trifft auf klare Linien aus Stahl.", "images": ["p2-1.webp", "p2-2.webp", "p2-3.webp"], "visible": true, "featured": true}, {"id": "3", "title": "Industrial-Pendelleuchte", "category": "Licht & Design", "description": "Schwarze Leuchten und warme Lichtakzente.", "images": ["p3-1.webp"], "visible": true, "featured": true}, {"id": "4", "title": "Sitzbank", "category": "Möbel & Wohnen", "description": "Holz und schwarzer Stahl in einer klaren Form.", "images": ["p4-1.webp", "p4-2.webp"], "visible": true, "featured": true}, {"id": "5", "title": "Wandregal Relax", "category": "Möbel & Wohnen", "description": "Individuelles Wandregal mit Schublade.", "images": ["p5-1.webp", "p5-2.webp"], "visible": true, "featured": true}, {"id": "6", "title": "Massivholzbett", "category": "Möbel & Wohnen", "description": "Markante Holzstruktur und indirekte Beleuchtung.", "images": ["p6-1.webp", "p6-2.webp", "p6-3.webp", "p6-4.webp"], "visible": true, "featured": true}, {"id": "7", "title": "Esstisch", "category": "Möbel & Wohnen", "description": "Holzplatte mit X-Stahlgestell.", "images": ["p7-1.webp", "p7-2.webp", "p7-3.webp"], "visible": true, "featured": false}, {"id": "8", "title": "Sensler Gartenstelen", "category": "Garten & Metall", "description": "Regionale Dialektwörter in Stahl mit Rostpatina.", "images": ["p8-1.webp", "p8-2.webp"], "visible": true, "featured": false}, {"id": "9", "title": "Feuerstelle", "category": "Garten & Metall", "description": "Kubische Feuerstelle für den Garten.", "images": ["p9-1.webp", "p9-2.webp"], "visible": true, "featured": false}, {"id": "10", "title": "Brennholzregal", "category": "Garten & Metall", "description": "Stauraum für Brennholz und Zubehör.", "images": ["p10-1.webp"], "visible": true, "featured": false}, {"id": "11", "title": "Terrassentreppe", "category": "Individuelle Projekte", "description": "Holz und Stahl mit individuellem Schriftzug.", "images": ["p11-1.webp"], "visible": true, "featured": false}]
+[
+  {
+    "id": "24c37352-6a80-46b7-9734-b09a4f337ad6",
+    "title": "Esstisch",
+    "category": "Möbel & Wohnen",
+    "description": "Esstisch Eiche rustikal.\nStahlgestell schwarz matt",
+    "images": [
+      "ca9c371a-8bb5-469f-a052-395ee8fae93f.webp",
+      "3662980c-c341-4b3b-970a-622325f8f8a7.webp",
+      "4d33f3d8-8e68-4f89-86f5-872082852fa5.webp"
+    ],
+    "visible": true,
+    "featured": false
+  },
+  {
+    "id": "1",
+    "title": "Alpines Geschenkset",
+    "category": "Laser & Gravur",
+    "description": "Persönliche Gravuren mit alpinen Motiven auf Holz, Schiefer und Metall.",
+    "images": [
+      "p1-1.webp",
+      "p1-2.webp",
+      "p1-3.webp",
+      "p1-4.webp"
+    ],
+    "visible": true,
+    "featured": true
+  },
+  {
+    "id": "2",
+    "title": "Magnetwand",
+    "category": "Möbel & Wohnen",
+    "description": "Rustikales Holz trifft auf klare Linien aus Stahl.",
+    "images": [
+      "p2-1.webp",
+      "p2-2.webp",
+      "p2-3.webp"
+    ],
+    "visible": true,
+    "featured": true
+  },
+  {
+    "id": "3",
+    "title": "Industrial-Pendelleuchte",
+    "category": "Licht & Design",
+    "description": "Schwarze Leuchten und warme Lichtakzente.",
+    "images": [
+      "p3-1.webp"
+    ],
+    "visible": true,
+    "featured": true
+  },
+  {
+    "id": "4",
+    "title": "Sitzbank",
+    "category": "Möbel & Wohnen",
+    "description": "Holz und schwarzer Stahl in einer klaren Form.",
+    "images": [
+      "p4-1.webp",
+      "p4-2.webp"
+    ],
+    "visible": true,
+    "featured": true
+  },
+  {
+    "id": "5",
+    "title": "Wandregal Relax",
+    "category": "Möbel & Wohnen",
+    "description": "Individuelles Wandregal mit Schublade.",
+    "images": [
+      "p5-1.webp",
+      "p5-2.webp"
+    ],
+    "visible": true,
+    "featured": true
+  },
+  {
+    "id": "6",
+    "title": "Massivholzbett",
+    "category": "Möbel & Wohnen",
+    "description": "Markante Holzstruktur und indirekte Beleuchtung.",
+    "images": [
+      "p6-1.webp",
+      "p6-2.webp",
+      "p6-3.webp",
+      "p6-4.webp"
+    ],
+    "visible": true,
+    "featured": true
+  },
+  {
+    "id": "7",
+    "title": "Esstisch",
+    "category": "Möbel & Wohnen",
+    "description": "Holzplatte mit X-Stahlgestell.",
+    "images": [
+      "p7-1.webp",
+      "p7-2.webp",
+      "p7-3.webp"
+    ],
+    "visible": true,
+    "featured": false
+  },
+  {
+    "id": "8",
+    "title": "Sensler Gartenstelen",
+    "category": "Garten & Metall",
+    "description": "Regionale Dialektwörter in Stahl mit Rostpatina.",
+    "images": [
+      "p8-1.webp",
+      "p8-2.webp"
+    ],
+    "visible": true,
+    "featured": false
+  },
+  {
+    "id": "9",
+    "title": "Feuerstelle",
+    "category": "Garten & Metall",
+    "description": "Kubische Feuerstelle für den Garten.",
+    "images": [
+      "p9-1.webp",
+      "p9-2.webp"
+    ],
+    "visible": true,
+    "featured": false
+  },
+  {
+    "id": "10",
+    "title": "Brennholzregal",
+    "category": "Garten & Metall",
+    "description": "Stauraum für Brennholz und Zubehör.",
+    "images": [
+      "p10-1.webp"
+    ],
+    "visible": true,
+    "featured": false
+  },
+  {
+    "id": "11",
+    "title": "Terrassentreppe",
+    "category": "Individuelle Projekte",
+    "description": "Holz und Stahl mit individuellem Schriftzug.",
+    "images": [
+      "p11-1.webp"
+    ],
+    "visible": true,
+    "featured": false
+  }
+]
