@@ -67,22 +67,8 @@
     "category": "Möbel & Wohnen",
     "description": "Esstisch mit Stahlgestell schwarz matt und Eichentischblatt rustikal & geölt",
     "images": [
-      "c3c26a0d-735b-47b8-b57b-8107aec86f92.webp",
       "3e8ffc78-01db-4f82-a220-c7e967604757.webp",
       "6ca84f24-457b-4673-ad11-b92caab5b92c.webp"
-    ],
-    "visible": true,
-    "featured": false
-  },
-  {
-    "id": "24c37352-6a80-46b7-9734-b09a4f337ad6",
-    "title": "Esstisch",
-    "category": "Möbel & Wohnen",
-    "description": "Esstisch Eiche rustikal.\nStahlgestell schwarz matt",
-    "images": [
-      "ca9c371a-8bb5-469f-a052-395ee8fae93f.webp",
-      "3662980c-c341-4b3b-970a-622325f8f8a7.webp",
-      "4d33f3d8-8e68-4f89-86f5-872082852fa5.webp"
     ],
     "visible": true,
     "featured": false
@@ -168,11 +154,10 @@
     "id": "7",
     "title": "Esstisch",
     "category": "Möbel & Wohnen",
-    "description": "Holzplatte mit X-Stahlgestell.",
+    "description": "Tischblatt aus europäischem Nussbaum mit X-Stahlgestell.",
     "images": [
       "p7-1.webp",
-      "p7-2.webp",
-      "p7-3.webp"
+      "p7-2.webp"
     ],
     "visible": true,
     "featured": false
