@@ -1,5 +1,80 @@
 [
   {
+    "id": "2f1de459-8622-4615-863c-ec0b9a2635e7",
+    "title": "Hochbett Kinder",
+    "category": "Möbel & Wohnen",
+    "description": "Hochbett mit Aufstiegstreppe und LED Unterbodenbeleuchtung.\nIm Kopfteil integrierter Staukasten mit LED-Fernbedienung und Steckdose",
+    "images": [
+      "d00711d8-c52f-415b-8bb0-02a65ebee541.webp",
+      "870c4bad-9c46-4505-b9bb-f13824124ae5.webp",
+      "5302f28e-32e9-40a5-a576-88164063fca4.webp",
+      "93e4e67d-2320-4635-99c5-588f707c24f8.webp"
+    ],
+    "visible": true,
+    "featured": false
+  },
+  {
+    "id": "b92d752f-7d39-4f74-90c4-801e3ff71664",
+    "title": "Glas graviert",
+    "category": "Laser & Gravur",
+    "description": "Lasergravuren auf Glas",
+    "images": [
+      "76612a6a-4dc5-4813-94b4-695d22495be8.webp"
+    ],
+    "visible": true,
+    "featured": false
+  },
+  {
+    "id": "e907bc2e-200d-40e1-8248-67e115ea7205",
+    "title": "Laserarbeiten Industrie",
+    "category": "Laser & Gravur",
+    "description": "Gelaserte Kennzeichnungsschilder.\nSelbstklebend in verschiedenen Materialien",
+    "images": [
+      "838e6f65-ceff-4618-ab45-0e63f2411b70.webp",
+      "b73ac57f-3302-464a-8152-aa5409c9f3a5.webp"
+    ],
+    "visible": true,
+    "featured": false
+  },
+  {
+    "id": "1b041343-64d9-4a9d-ab9c-7c139536a12d",
+    "title": "Sichtschutz bepflanzt",
+    "category": "Garten & Metall",
+    "description": "Sichtschutz zum Bepflanzen.",
+    "images": [
+      "29957ea3-3c5a-4d61-8915-9751e27b381f.webp",
+      "1023a69b-85f0-42e6-8240-4d9eb6419b06.webp",
+      "df1d2072-e887-49a8-a329-ceaa5ad89798.webp"
+    ],
+    "visible": true,
+    "featured": false
+  },
+  {
+    "id": "2f4cbdee-45c0-4fef-ace8-6b277a2372ed",
+    "title": "Schilder rostig seislerArt",
+    "category": "Garten & Metall",
+    "description": "Stahlschilder mit Seisler-Wörtern rostig",
+    "images": [
+      "41004e7e-be8f-47c9-b059-cce460b190b4.webp",
+      "d2c0e5d7-8c98-4f82-ba8b-24827c7d987c.webp"
+    ],
+    "visible": true,
+    "featured": false
+  },
+  {
+    "id": "e1169331-32cd-4dce-b513-38e66048a831",
+    "title": "Esstisch Eiche Rustikal",
+    "category": "Möbel & Wohnen",
+    "description": "Esstisch mit Stahlgestell schwarz matt und Eichentischblatt rustikal & geölt",
+    "images": [
+      "c3c26a0d-735b-47b8-b57b-8107aec86f92.webp",
+      "3e8ffc78-01db-4f82-a220-c7e967604757.webp",
+      "6ca84f24-457b-4673-ad11-b92caab5b92c.webp"
+    ],
+    "visible": true,
+    "featured": false
+  },
+  {
     "id": "24c37352-6a80-46b7-9734-b09a4f337ad6",
     "title": "Esstisch",
     "category": "Möbel & Wohnen",
