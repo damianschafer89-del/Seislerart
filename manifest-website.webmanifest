@@ -1,0 +1,24 @@
+{
+  "id": "./index.html",
+  "name": "seislerART",
+  "short_name": "seislerART",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#42634e",
+  "theme_color": "#42634e",
+  "icons": [
+    {
+      "src": "icon-website-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-website-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
