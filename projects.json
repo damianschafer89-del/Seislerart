@@ -1,5 +1,16 @@
 [
   {
+    "id": "de190449-baf6-47d7-96c8-35fe2dd1adf6",
+    "title": "Weihnachtsdeko Gelasert",
+    "category": "Laser & Gravur",
+    "description": "Beispiele kleiner Dekoartikel passend zur Weihnachtszeit.\nAls Streudeko oder Geschenkbeschriftung.",
+    "images": [
+      "0cdd4cf6-d238-4bed-a424-f38197b9e235.webp"
+    ],
+    "visible": true,
+    "featured": false
+  },
+  {
     "id": "d35b783d-d750-4d3b-8e06-6152c6542c81",
     "title": "Wanduhr",
     "category": "Möbel & Wohnen",
