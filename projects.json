@@ -1,5 +1,33 @@
 [
   {
+    "id": "d35b783d-d750-4d3b-8e06-6152c6542c81",
+    "title": "Wanduhr",
+    "category": "Möbel & Wohnen",
+    "description": "Wanduhr aus Holz und Stahl",
+    "images": [
+      "3e985f08-2de4-4eee-acd8-674920da1308.webp",
+      "dbeb1955-cbae-42c8-be50-b483bb6fd115.webp",
+      "b6dae0ef-5a2f-4b52-9565-627dffe6331b.webp",
+      "1d4a9ee4-dcb3-4fab-bc9a-3c7ec7877523.webp"
+    ],
+    "visible": true,
+    "featured": false
+  },
+  {
+    "id": "51e3e7b9-f8ba-49d9-9d22-1e3a9a6bb24a",
+    "title": "Sonnenuhr",
+    "category": "Garten & Metall",
+    "description": "Sonnenuhr mit Winter- und Sommerzeit",
+    "images": [
+      "79faceff-909d-41a7-8dc5-87347442df8b.webp",
+      "7ca58eb4-91cb-496f-849c-2f4833c3d1dd.webp",
+      "9c3c6b79-affa-48b1-937c-6148490efc8d.webp",
+      "fc728748-818f-4f4d-b1b9-57bc0e29c3ed.webp"
+    ],
+    "visible": true,
+    "featured": false
+  },
+  {
     "id": "6b8909a0-7793-40ef-b1ef-a32879961f04",
     "title": "Garderobe Kinder",
     "category": "Möbel & Wohnen",
