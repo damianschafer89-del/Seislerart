@@ -1,5 +1,17 @@
 [
   {
+    "id": "6b8909a0-7793-40ef-b1ef-a32879961f04",
+    "title": "Garderobe Kinder",
+    "category": "Möbel & Wohnen",
+    "description": "Kleine Garderobe im Eingang.",
+    "images": [
+      "9b06e1ea-bd90-42ce-af1d-34b4f673d1c3.webp",
+      "200aca13-1d9a-4352-bb5d-8722a43556a2.webp"
+    ],
+    "visible": true,
+    "featured": false
+  },
+  {
     "id": "2f1de459-8622-4615-863c-ec0b9a2635e7",
     "title": "Hochbett Kinder",
     "category": "Möbel & Wohnen",
