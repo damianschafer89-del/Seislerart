@@ -1,5 +1,18 @@
 [
   {
+    "id": "6570115d-93b3-4b8b-96e3-ef2e2f2083e5",
+    "title": "Teelicht",
+    "category": "Laser & Gravur",
+    "description": "Kleines Mitbringsel\nAls Teelicht oder Geschenkverpackung",
+    "images": [
+      "5d382821-0af5-4b42-84f5-9f852c0fdb8a.webp",
+      "5bfd0d77-31f6-4424-aa1e-94b9f33af23a.webp",
+      "582b5219-2326-4b36-91ee-4276ab46d376.webp"
+    ],
+    "visible": true,
+    "featured": false
+  },
+  {
     "id": "3bb7e4aa-e39d-47c8-9b71-2bb705e3e979",
     "title": "Lasergravur auf Nussbaum",
     "category": "Laser & Gravur",
