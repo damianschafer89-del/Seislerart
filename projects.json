@@ -10,7 +10,34 @@
       "54acc2ed-69dd-4f82-9beb-bb45210e5ec0.webp"
     ],
     "visible": true,
-    "featured": false
+    "featured": false,
+    "seo": {
+      "slug": "kugelschreiber-mit-gravur",
+      "index": true
+    },
+    "imageInfo": {
+      "6122f867-7a7b-409e-9af4-310c28601ff7.webp": {
+        "width": 1200,
+        "height": 1600,
+        "thumb": true,
+        "thumbWidth": 480,
+        "thumbHeight": 640
+      },
+      "fdc6f051-20cc-4358-8e66-0fb0ddefa631.webp": {
+        "width": 1600,
+        "height": 1200,
+        "thumb": true,
+        "thumbWidth": 640,
+        "thumbHeight": 480
+      },
+      "54acc2ed-69dd-4f82-9beb-bb45210e5ec0.webp": {
+        "width": 1600,
+        "height": 1200,
+        "thumb": true,
+        "thumbWidth": 640,
+        "thumbHeight": 480
+      }
+    }
   },
   {
     "id": "3b3a5da4-6975-48b7-bcd7-194c67c6355e",
@@ -23,7 +50,34 @@
       "ce32b670-af9e-4af7-8015-b4e1b16e50a7.webp"
     ],
     "visible": true,
-    "featured": false
+    "featured": false,
+    "seo": {
+      "slug": "werkzeugbeschriftungen",
+      "index": true
+    },
+    "imageInfo": {
+      "e9592aaa-77ca-45d3-8465-29eb6b7dd9e7.webp": {
+        "width": 1200,
+        "height": 1600,
+        "thumb": true,
+        "thumbWidth": 480,
+        "thumbHeight": 640
+      },
+      "cbc5b3e5-1b35-47d4-8c31-b204022618e5.webp": {
+        "width": 1200,
+        "height": 1600,
+        "thumb": true,
+        "thumbWidth": 480,
+        "thumbHeight": 640
+      },
+      "ce32b670-af9e-4af7-8015-b4e1b16e50a7.webp": {
+        "width": 1600,
+        "height": 1200,
+        "thumb": true,
+        "thumbWidth": 640,
+        "thumbHeight": 480
+      }
+    }
   },
   {
     "id": "1c18c5aa-45f0-4da1-b50b-686e715edd8d",
@@ -37,7 +91,41 @@
       "7a2ee9c6-f887-46a0-8b4a-49281a2dfb47.webp"
     ],
     "visible": true,
-    "featured": false
+    "featured": false,
+    "seo": {
+      "slug": "taschenmesser-personalisiert",
+      "index": true
+    },
+    "imageInfo": {
+      "206eb1aa-8265-4aa2-bad1-2a013c1900a0.webp": {
+        "width": 1200,
+        "height": 1600,
+        "thumb": true,
+        "thumbWidth": 480,
+        "thumbHeight": 640
+      },
+      "46b2926a-42f5-4427-8040-1e82319a0ff6.webp": {
+        "width": 1200,
+        "height": 1600,
+        "thumb": true,
+        "thumbWidth": 480,
+        "thumbHeight": 640
+      },
+      "6ec4c8f0-ee3c-4be9-95d7-2eabd4c1749c.webp": {
+        "width": 1200,
+        "height": 1600,
+        "thumb": true,
+        "thumbWidth": 480,
+        "thumbHeight": 640
+      },
+      "7a2ee9c6-f887-46a0-8b4a-49281a2dfb47.webp": {
+        "width": 1200,
+        "height": 1600,
+        "thumb": true,
+        "thumbWidth": 480,
+        "thumbHeight": 640
+      }
+    }
   },
   {
     "id": "a4b8223c-c32f-4d5d-9e86-bf4dc160ec20",
@@ -49,7 +137,27 @@
       "4dd85340-c8ef-4cb5-a22c-b2ff91951892.webp"
     ],
     "visible": true,
-    "featured": false
+    "featured": false,
+    "seo": {
+      "slug": "bleistift-mit-gravur",
+      "index": true
+    },
+    "imageInfo": {
+      "9d37bffb-ac23-440d-8f37-5d131a82f2fc.webp": {
+        "width": 1200,
+        "height": 1600,
+        "thumb": true,
+        "thumbWidth": 480,
+        "thumbHeight": 640
+      },
+      "4dd85340-c8ef-4cb5-a22c-b2ff91951892.webp": {
+        "width": 1200,
+        "height": 1600,
+        "thumb": true,
+        "thumbWidth": 480,
+        "thumbHeight": 640
+      }
+    }
   },
   {
     "id": "dd594489-f996-4512-9c6a-6ea1c2d718e0",
@@ -60,7 +168,20 @@
       "e5db86cb-a0b7-49e4-95f5-af9198133cb6.webp"
     ],
     "visible": true,
-    "featured": false
+    "featured": false,
+    "seo": {
+      "slug": "weinglas-mit-kaiseregg",
+      "index": true
+    },
+    "imageInfo": {
+      "e5db86cb-a0b7-49e4-95f5-af9198133cb6.webp": {
+        "width": 1086,
+        "height": 1448,
+        "thumb": true,
+        "thumbWidth": 480,
+        "thumbHeight": 640
+      }
+    }
   },
   {
     "id": "6570115d-93b3-4b8b-96e3-ef2e2f2083e5",
@@ -73,7 +194,34 @@
       "582b5219-2326-4b36-91ee-4276ab46d376.webp"
     ],
     "visible": true,
-    "featured": false
+    "featured": false,
+    "seo": {
+      "slug": "teelicht",
+      "index": true
+    },
+    "imageInfo": {
+      "5d382821-0af5-4b42-84f5-9f852c0fdb8a.webp": {
+        "width": 1200,
+        "height": 1600,
+        "thumb": true,
+        "thumbWidth": 480,
+        "thumbHeight": 640
+      },
+      "5bfd0d77-31f6-4424-aa1e-94b9f33af23a.webp": {
+        "width": 1200,
+        "height": 1600,
+        "thumb": true,
+        "thumbWidth": 480,
+        "thumbHeight": 640
+      },
+      "582b5219-2326-4b36-91ee-4276ab46d376.webp": {
+        "width": 1200,
+        "height": 1600,
+        "thumb": true,
+        "thumbWidth": 480,
+        "thumbHeight": 640
+      }
+    }
   },
   {
     "id": "3bb7e4aa-e39d-47c8-9b71-2bb705e3e979",
@@ -85,7 +233,27 @@
       "0fa58411-b463-4752-bee6-8c96b68f47ad.webp"
     ],
     "visible": true,
-    "featured": false
+    "featured": false,
+    "seo": {
+      "slug": "lasergravur-auf-nussbaum",
+      "index": true
+    },
+    "imageInfo": {
+      "466578de-576f-4b3e-8df0-ace281364a4d.webp": {
+        "width": 1200,
+        "height": 1600,
+        "thumb": true,
+        "thumbWidth": 480,
+        "thumbHeight": 640
+      },
+      "0fa58411-b463-4752-bee6-8c96b68f47ad.webp": {
+        "width": 1200,
+        "height": 1600,
+        "thumb": true,
+        "thumbWidth": 480,
+        "thumbHeight": 640
+      }
+    }
   },
   {
     "id": "de190449-baf6-47d7-96c8-35fe2dd1adf6",
@@ -96,7 +264,20 @@
       "0cdd4cf6-d238-4bed-a424-f38197b9e235.webp"
     ],
     "visible": true,
-    "featured": false
+    "featured": false,
+    "seo": {
+      "slug": "weihnachtsdeko-gelasert",
+      "index": true
+    },
+    "imageInfo": {
+      "0cdd4cf6-d238-4bed-a424-f38197b9e235.webp": {
+        "width": 1200,
+        "height": 1600,
+        "thumb": true,
+        "thumbWidth": 480,
+        "thumbHeight": 640
+      }
+    }
   },
   {
     "id": "d35b783d-d750-4d3b-8e06-6152c6542c81",
@@ -110,7 +291,41 @@
       "1d4a9ee4-dcb3-4fab-bc9a-3c7ec7877523.webp"
     ],
     "visible": true,
-    "featured": false
+    "featured": false,
+    "seo": {
+      "slug": "wanduhr",
+      "index": true
+    },
+    "imageInfo": {
+      "3e985f08-2de4-4eee-acd8-674920da1308.webp": {
+        "width": 1200,
+        "height": 1600,
+        "thumb": true,
+        "thumbWidth": 480,
+        "thumbHeight": 640
+      },
+      "dbeb1955-cbae-42c8-be50-b483bb6fd115.webp": {
+        "width": 1200,
+        "height": 1600,
+        "thumb": true,
+        "thumbWidth": 480,
+        "thumbHeight": 640
+      },
+      "b6dae0ef-5a2f-4b52-9565-627dffe6331b.webp": {
+        "width": 1200,
+        "height": 1600,
+        "thumb": true,
+        "thumbWidth": 480,
+        "thumbHeight": 640
+      },
+      "1d4a9ee4-dcb3-4fab-bc9a-3c7ec7877523.webp": {
+        "width": 1200,
+        "height": 1600,
+        "thumb": true,
+        "thumbWidth": 480,
+        "thumbHeight": 640
+      }
+    }
   },
   {
     "id": "51e3e7b9-f8ba-49d9-9d22-1e3a9a6bb24a",
@@ -124,7 +339,41 @@
       "fc728748-818f-4f4d-b1b9-57bc0e29c3ed.webp"
     ],
     "visible": true,
-    "featured": false
+    "featured": false,
+    "seo": {
+      "slug": "sonnenuhr",
+      "index": true
+    },
+    "imageInfo": {
+      "79faceff-909d-41a7-8dc5-87347442df8b.webp": {
+        "width": 1200,
+        "height": 1600,
+        "thumb": true,
+        "thumbWidth": 480,
+        "thumbHeight": 640
+      },
+      "7ca58eb4-91cb-496f-849c-2f4833c3d1dd.webp": {
+        "width": 1200,
+        "height": 1600,
+        "thumb": true,
+        "thumbWidth": 480,
+        "thumbHeight": 640
+      },
+      "9c3c6b79-affa-48b1-937c-6148490efc8d.webp": {
+        "width": 1200,
+        "height": 1600,
+        "thumb": true,
+        "thumbWidth": 480,
+        "thumbHeight": 640
+      },
+      "fc728748-818f-4f4d-b1b9-57bc0e29c3ed.webp": {
+        "width": 1200,
+        "height": 1600,
+        "thumb": true,
+        "thumbWidth": 480,
+        "thumbHeight": 640
+      }
+    }
   },
   {
     "id": "6b8909a0-7793-40ef-b1ef-a32879961f04",
@@ -136,7 +385,27 @@
       "200aca13-1d9a-4352-bb5d-8722a43556a2.webp"
     ],
     "visible": true,
-    "featured": false
+    "featured": false,
+    "seo": {
+      "slug": "garderobe-kinder",
+      "index": true
+    },
+    "imageInfo": {
+      "9b06e1ea-bd90-42ce-af1d-34b4f673d1c3.webp": {
+        "width": 1600,
+        "height": 1200,
+        "thumb": true,
+        "thumbWidth": 640,
+        "thumbHeight": 480
+      },
+      "200aca13-1d9a-4352-bb5d-8722a43556a2.webp": {
+        "width": 1200,
+        "height": 1600,
+        "thumb": true,
+        "thumbWidth": 480,
+        "thumbHeight": 640
+      }
+    }
   },
   {
     "id": "2f1de459-8622-4615-863c-ec0b9a2635e7",
@@ -150,7 +419,41 @@
       "93e4e67d-2320-4635-99c5-588f707c24f8.webp"
     ],
     "visible": true,
-    "featured": false
+    "featured": false,
+    "seo": {
+      "slug": "hochbett-kinder",
+      "index": true
+    },
+    "imageInfo": {
+      "d00711d8-c52f-415b-8bb0-02a65ebee541.webp": {
+        "width": 1600,
+        "height": 1200,
+        "thumb": true,
+        "thumbWidth": 640,
+        "thumbHeight": 480
+      },
+      "870c4bad-9c46-4505-b9bb-f13824124ae5.webp": {
+        "width": 1600,
+        "height": 1200,
+        "thumb": true,
+        "thumbWidth": 640,
+        "thumbHeight": 480
+      },
+      "5302f28e-32e9-40a5-a576-88164063fca4.webp": {
+        "width": 1200,
+        "height": 1600,
+        "thumb": true,
+        "thumbWidth": 480,
+        "thumbHeight": 640
+      },
+      "93e4e67d-2320-4635-99c5-588f707c24f8.webp": {
+        "width": 1200,
+        "height": 1600,
+        "thumb": true,
+        "thumbWidth": 480,
+        "thumbHeight": 640
+      }
+    }
   },
   {
     "id": "b92d752f-7d39-4f74-90c4-801e3ff71664",
@@ -161,7 +464,20 @@
       "76612a6a-4dc5-4813-94b4-695d22495be8.webp"
     ],
     "visible": true,
-    "featured": false
+    "featured": false,
+    "seo": {
+      "slug": "glas-graviert",
+      "index": true
+    },
+    "imageInfo": {
+      "76612a6a-4dc5-4813-94b4-695d22495be8.webp": {
+        "width": 1600,
+        "height": 1200,
+        "thumb": true,
+        "thumbWidth": 640,
+        "thumbHeight": 480
+      }
+    }
   },
   {
     "id": "e907bc2e-200d-40e1-8248-67e115ea7205",
@@ -173,7 +489,27 @@
       "b73ac57f-3302-464a-8152-aa5409c9f3a5.webp"
     ],
     "visible": true,
-    "featured": false
+    "featured": false,
+    "seo": {
+      "slug": "laserarbeiten-industrie",
+      "index": true
+    },
+    "imageInfo": {
+      "838e6f65-ceff-4618-ab45-0e63f2411b70.webp": {
+        "width": 1600,
+        "height": 1200,
+        "thumb": true,
+        "thumbWidth": 640,
+        "thumbHeight": 480
+      },
+      "b73ac57f-3302-464a-8152-aa5409c9f3a5.webp": {
+        "width": 1200,
+        "height": 1600,
+        "thumb": true,
+        "thumbWidth": 480,
+        "thumbHeight": 640
+      }
+    }
   },
   {
     "id": "1b041343-64d9-4a9d-ab9c-7c139536a12d",
@@ -186,7 +522,34 @@
       "df1d2072-e887-49a8-a329-ceaa5ad89798.webp"
     ],
     "visible": true,
-    "featured": false
+    "featured": false,
+    "seo": {
+      "slug": "sichtschutz-bepflanzt",
+      "index": true
+    },
+    "imageInfo": {
+      "29957ea3-3c5a-4d61-8915-9751e27b381f.webp": {
+        "width": 1200,
+        "height": 1600,
+        "thumb": true,
+        "thumbWidth": 480,
+        "thumbHeight": 640
+      },
+      "1023a69b-85f0-42e6-8240-4d9eb6419b06.webp": {
+        "width": 1200,
+        "height": 1600,
+        "thumb": true,
+        "thumbWidth": 480,
+        "thumbHeight": 640
+      },
+      "df1d2072-e887-49a8-a329-ceaa5ad89798.webp": {
+        "width": 1200,
+        "height": 1600,
+        "thumb": true,
+        "thumbWidth": 480,
+        "thumbHeight": 640
+      }
+    }
   },
   {
     "id": "2f4cbdee-45c0-4fef-ace8-6b277a2372ed",
@@ -198,7 +561,27 @@
       "d2c0e5d7-8c98-4f82-ba8b-24827c7d987c.webp"
     ],
     "visible": true,
-    "featured": false
+    "featured": false,
+    "seo": {
+      "slug": "schilder-rostig-seislerart",
+      "index": true
+    },
+    "imageInfo": {
+      "41004e7e-be8f-47c9-b059-cce460b190b4.webp": {
+        "width": 1200,
+        "height": 1600,
+        "thumb": true,
+        "thumbWidth": 480,
+        "thumbHeight": 640
+      },
+      "d2c0e5d7-8c98-4f82-ba8b-24827c7d987c.webp": {
+        "width": 1200,
+        "height": 1600,
+        "thumb": true,
+        "thumbWidth": 480,
+        "thumbHeight": 640
+      }
+    }
   },
   {
     "id": "e1169331-32cd-4dce-b513-38e66048a831",
@@ -210,7 +593,27 @@
       "6ca84f24-457b-4673-ad11-b92caab5b92c.webp"
     ],
     "visible": true,
-    "featured": false
+    "featured": false,
+    "seo": {
+      "slug": "esstisch-eiche-rustikal",
+      "index": true
+    },
+    "imageInfo": {
+      "3e8ffc78-01db-4f82-a220-c7e967604757.webp": {
+        "width": 1600,
+        "height": 1200,
+        "thumb": true,
+        "thumbWidth": 640,
+        "thumbHeight": 480
+      },
+      "6ca84f24-457b-4673-ad11-b92caab5b92c.webp": {
+        "width": 1600,
+        "height": 1200,
+        "thumb": true,
+        "thumbWidth": 640,
+        "thumbHeight": 480
+      }
+    }
   },
   {
     "id": "1",
@@ -225,7 +628,48 @@
       "9f50af6e-4f10-49fd-a16b-db88305b168b.webp"
     ],
     "visible": false,
-    "featured": true
+    "featured": true,
+    "seo": {
+      "slug": "alpines-geschenkset",
+      "index": true
+    },
+    "imageInfo": {
+      "p1-1.webp": {
+        "width": 1125,
+        "height": 1500,
+        "thumb": true,
+        "thumbWidth": 480,
+        "thumbHeight": 640
+      },
+      "p1-2.webp": {
+        "width": 1125,
+        "height": 1500,
+        "thumb": true,
+        "thumbWidth": 480,
+        "thumbHeight": 640
+      },
+      "p1-3.webp": {
+        "width": 1500,
+        "height": 1125,
+        "thumb": true,
+        "thumbWidth": 640,
+        "thumbHeight": 480
+      },
+      "p1-4.webp": {
+        "width": 1500,
+        "height": 1125,
+        "thumb": true,
+        "thumbWidth": 640,
+        "thumbHeight": 480
+      },
+      "9f50af6e-4f10-49fd-a16b-db88305b168b.webp": {
+        "width": 1600,
+        "height": 1200,
+        "thumb": true,
+        "thumbWidth": 640,
+        "thumbHeight": 480
+      }
+    }
   },
   {
     "id": "2",
@@ -238,7 +682,34 @@
       "p2-3.webp"
     ],
     "visible": true,
-    "featured": true
+    "featured": true,
+    "seo": {
+      "slug": "magnetwand",
+      "index": true
+    },
+    "imageInfo": {
+      "p2-1.webp": {
+        "width": 1125,
+        "height": 1500,
+        "thumb": true,
+        "thumbWidth": 480,
+        "thumbHeight": 640
+      },
+      "p2-2.webp": {
+        "width": 1125,
+        "height": 1500,
+        "thumb": true,
+        "thumbWidth": 480,
+        "thumbHeight": 640
+      },
+      "p2-3.webp": {
+        "width": 1125,
+        "height": 1500,
+        "thumb": true,
+        "thumbWidth": 480,
+        "thumbHeight": 640
+      }
+    }
   },
   {
     "id": "3",
@@ -249,7 +720,20 @@
       "p3-1.webp"
     ],
     "visible": true,
-    "featured": true
+    "featured": true,
+    "seo": {
+      "slug": "industrial-pendelleuchte",
+      "index": true
+    },
+    "imageInfo": {
+      "p3-1.webp": {
+        "width": 1125,
+        "height": 1500,
+        "thumb": true,
+        "thumbWidth": 480,
+        "thumbHeight": 640
+      }
+    }
   },
   {
     "id": "4",
@@ -261,7 +745,27 @@
       "p4-2.webp"
     ],
     "visible": true,
-    "featured": true
+    "featured": true,
+    "seo": {
+      "slug": "sitzbank",
+      "index": true
+    },
+    "imageInfo": {
+      "p4-1.webp": {
+        "width": 1125,
+        "height": 1500,
+        "thumb": true,
+        "thumbWidth": 480,
+        "thumbHeight": 640
+      },
+      "p4-2.webp": {
+        "width": 1125,
+        "height": 1500,
+        "thumb": true,
+        "thumbWidth": 480,
+        "thumbHeight": 640
+      }
+    }
   },
   {
     "id": "5",
@@ -273,7 +777,27 @@
       "p5-2.webp"
     ],
     "visible": true,
-    "featured": true
+    "featured": true,
+    "seo": {
+      "slug": "wandregal-relax",
+      "index": true
+    },
+    "imageInfo": {
+      "p5-1.webp": {
+        "width": 1500,
+        "height": 1125,
+        "thumb": true,
+        "thumbWidth": 640,
+        "thumbHeight": 480
+      },
+      "p5-2.webp": {
+        "width": 1500,
+        "height": 1125,
+        "thumb": true,
+        "thumbWidth": 640,
+        "thumbHeight": 480
+      }
+    }
   },
   {
     "id": "6",
@@ -287,7 +811,41 @@
       "p6-4.webp"
     ],
     "visible": true,
-    "featured": true
+    "featured": true,
+    "seo": {
+      "slug": "massivholzbett",
+      "index": true
+    },
+    "imageInfo": {
+      "p6-1.webp": {
+        "width": 1500,
+        "height": 1125,
+        "thumb": true,
+        "thumbWidth": 640,
+        "thumbHeight": 480
+      },
+      "p6-2.webp": {
+        "width": 1500,
+        "height": 1125,
+        "thumb": true,
+        "thumbWidth": 640,
+        "thumbHeight": 480
+      },
+      "p6-3.webp": {
+        "width": 1500,
+        "height": 1125,
+        "thumb": true,
+        "thumbWidth": 640,
+        "thumbHeight": 480
+      },
+      "p6-4.webp": {
+        "width": 1500,
+        "height": 1125,
+        "thumb": true,
+        "thumbWidth": 640,
+        "thumbHeight": 480
+      }
+    }
   },
   {
     "id": "7",
@@ -299,7 +857,27 @@
       "p7-2.webp"
     ],
     "visible": true,
-    "featured": false
+    "featured": false,
+    "seo": {
+      "slug": "esstisch",
+      "index": true
+    },
+    "imageInfo": {
+      "p7-1.webp": {
+        "width": 1125,
+        "height": 1500,
+        "thumb": true,
+        "thumbWidth": 480,
+        "thumbHeight": 640
+      },
+      "p7-2.webp": {
+        "width": 1125,
+        "height": 1500,
+        "thumb": true,
+        "thumbWidth": 480,
+        "thumbHeight": 640
+      }
+    }
   },
   {
     "id": "8",
@@ -311,7 +889,27 @@
       "p8-2.webp"
     ],
     "visible": true,
-    "featured": false
+    "featured": false,
+    "seo": {
+      "slug": "sensler-gartenstelen",
+      "index": true
+    },
+    "imageInfo": {
+      "p8-1.webp": {
+        "width": 1500,
+        "height": 1500,
+        "thumb": true,
+        "thumbWidth": 640,
+        "thumbHeight": 640
+      },
+      "p8-2.webp": {
+        "width": 1500,
+        "height": 1500,
+        "thumb": true,
+        "thumbWidth": 640,
+        "thumbHeight": 640
+      }
+    }
   },
   {
     "id": "9",
@@ -323,7 +921,27 @@
       "p9-2.webp"
     ],
     "visible": true,
-    "featured": false
+    "featured": false,
+    "seo": {
+      "slug": "feuerstelle",
+      "index": true
+    },
+    "imageInfo": {
+      "p9-1.webp": {
+        "width": 1500,
+        "height": 1500,
+        "thumb": true,
+        "thumbWidth": 640,
+        "thumbHeight": 640
+      },
+      "p9-2.webp": {
+        "width": 1125,
+        "height": 1500,
+        "thumb": true,
+        "thumbWidth": 480,
+        "thumbHeight": 640
+      }
+    }
   },
   {
     "id": "10",
@@ -334,7 +952,20 @@
       "p10-1.webp"
     ],
     "visible": true,
-    "featured": false
+    "featured": false,
+    "seo": {
+      "slug": "brennholzregal",
+      "index": true
+    },
+    "imageInfo": {
+      "p10-1.webp": {
+        "width": 1125,
+        "height": 1500,
+        "thumb": true,
+        "thumbWidth": 480,
+        "thumbHeight": 640
+      }
+    }
   },
   {
     "id": "11",
@@ -345,6 +976,19 @@
       "p11-1.webp"
     ],
     "visible": true,
-    "featured": false
+    "featured": false,
+    "seo": {
+      "slug": "terrassentreppe",
+      "index": true
+    },
+    "imageInfo": {
+      "p11-1.webp": {
+        "width": 1500,
+        "height": 1125,
+        "thumb": true,
+        "thumbWidth": 640,
+        "thumbHeight": 480
+      }
+    }
   }
 ]

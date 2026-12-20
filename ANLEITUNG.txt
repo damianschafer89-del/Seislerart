@@ -1,2 +1,41 @@
-V6.1 – alle Dateien direkt im Hauptverzeichnis hochladen. Keine Unterordner. Bestehende Dateien ersetzen. Admin: https://damianschafer89-del.github.io/Seislerart/admin.html
-GitHub Fine-grained Token: nur Seislerart, Contents Read and write, Metadata Read-only. Token niemals hochladen.
+seislerART – V73 SEO-Update • 20.12.2026
+========================================
+Backup: Dieser ZIP enthält den bisherigen Stand mit allen Originalbildern und Projekten.
+Die Live-Website wurde nicht geändert.
+
+INSTALLATION (GitHub Pages)
+1. ZIP entpacken. Im Ordner Seislerart-main befinden sich die Dateien.
+2. Inhalt dieses Ordners im bestehenden Repository damianschafer89-del/Seislerart
+   in den Branch main übernehmen, vorhandene Dateien ersetzen.
+   Wichtig: Die neuen Ordner kategorien/, projekte/ und thumbs/ samt Inhalt
+   müssen mit hochgeladen werden. Nicht als zusätzlichen übergeordneten Ordner
+   oder als ZIP-Datei hochladen. Empfehlung: GitHub Desktop oder Git-Client.
+3. Commit und Push. Warten, bis GitHub Pages erfolgreich veröffentlicht hat.
+4. https://seislerart.ch/ und https://seislerart.ch/admin.html prüfen.
+5. https://seislerart.ch/sitemap.xml und https://seislerart.ch/robots.txt öffnen.
+6. In Google Search Console > Sitemaps > sitemap.xml einreichen.
+   Danach können wichtige Seiten per URL-Prüfung beantragt werden.
+
+CMS
+- Bestehender Fine-grained Token weiterhin gültig (Repository Seislerart,
+  Contents Read and write, Metadata Read-only). Token niemals hochladen.
+- Startseite: SEO & Google – Titel und Beschreibung.
+- Projekte: SEO & Google – URL, Titel, Beschreibung, Indexierungsoption.
+  Bildbeschreibungen pro Foto. Leere SEO-Felder werden automatisch ergänzt.
+- Kategorien: SEO & Google innerhalb der Kategorie im Seiteneditor.
+- Veröffentlichen aktualisiert die HTML-Einzelseiten, Sitemap und robots.txt
+  zusammen mit Projektdaten in einem GitHub-Commit.
+- Ausgeblendete Projekte werden aus den generierten Seiten und der Sitemap
+  entfernt. Originalbilder und JSON bleiben öffentlich erreichbar: nicht
+  für vertrauliche Inhalte verwenden.
+- URL-Namen nach Veröffentlichung möglichst nicht ändern; alte URLs werden
+  bei Änderung entfernt, es gibt keine automatische Weiterleitung.
+- Alle neuen Projektbilder erhalten eine 640-Pixel-Vorschau; die Originale
+  bleiben erhalten. Profil/Unternehmensdaten als Organization und Services.
+- Kein Google-Unternehmensprofil und keine zusätzlichen externen Dienste
+  wurden erstellt. Indexierung und Ranking werden von Google entschieden.
+
+PRÜFUNG
+JavaScript-Syntax, statische HTML-Generierung, Sitemap, Dateilinks und
+Ausblenden/noindex lokal geprüft. Live-GitHub-Veröffentlichung und
+Admin-Bedienung im Browser nach Installation prüfen.
