@@ -1,5 +1,17 @@
 [
   {
+    "id": "a4b8223c-c32f-4d5d-9e86-bf4dc160ec20",
+    "title": "Bleistift mit Gravur",
+    "category": "Laser & Gravur",
+    "description": "Einfacher Holzbleistift mit persönlicher Lasergravur",
+    "images": [
+      "9d37bffb-ac23-440d-8f37-5d131a82f2fc.webp",
+      "4dd85340-c8ef-4cb5-a22c-b2ff91951892.webp"
+    ],
+    "visible": true,
+    "featured": false
+  },
+  {
     "id": "dd594489-f996-4512-9c6a-6ea1c2d718e0",
     "title": "Weinglas mit Kaiseregg",
     "category": "Laser & Gravur",
