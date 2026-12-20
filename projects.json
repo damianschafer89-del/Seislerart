@@ -1,5 +1,18 @@
 [
   {
+    "id": "8a456e8d-e93c-4a11-9aa7-51e584941885",
+    "title": "Kugelschreiber mit Gravur",
+    "category": "Laser & Gravur",
+    "description": "Personalisierte Kugelschreiber",
+    "images": [
+      "6122f867-7a7b-409e-9af4-310c28601ff7.webp",
+      "fdc6f051-20cc-4358-8e66-0fb0ddefa631.webp",
+      "54acc2ed-69dd-4f82-9beb-bb45210e5ec0.webp"
+    ],
+    "visible": true,
+    "featured": false
+  },
+  {
     "id": "3b3a5da4-6975-48b7-bcd7-194c67c6355e",
     "title": "Werkzeugbeschriftungen",
     "category": "Laser & Gravur",
