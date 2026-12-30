@@ -15,7 +15,21 @@ const cpath=c=>'kategorien/'+catSlug(c)+'/';
 const isVisible=(p,site)=>p.visible!==false && site.categories.find(c=>c.name===p.category)?.visible!==false && site.pages.find(c=>c.id==='projekte')?.visible!==false;
 const projectMeta=p=>({title:compact(p.seo?.title)||p.title+' | seislerART Wünnewil',description:compact(p.seo?.description)||summary(p.description)||p.title+' – Projekt von seislerART aus Wünnewil im Sensebezirk.',index:p.seo?.index!==false});
 const catMeta=c=>({title:compact(c.seo?.title)||c.name+' | seislerART Sensebezirk',description:compact(c.seo?.description)||summary(c.text)||c.name+' – ausgewählte individuelle Projekte von seislerART in Wünnewil, Kanton Freiburg.',index:c.seo?.index!==false});
-const alt=(p,src)=>compact(p.imageAlt?.[src])||p.title;
+const alt=(p,src)=>compact(p.imageAlt?.[src])||compact(p.title);
+const homeMeta=site=>({title:compact(site.seo?.title)||defaults.title,description:compact(site.seo?.description)||defaults.description});
+const regional=site=>({region:compact(site.seo?.region),areas:Array.isArray(site.seo?.areas)?site.seo.areas.map(compact).filter(Boolean):[],text:compact(site.seo?.regionalText)});
+const regionMarkup=site=>{const r=regional(site);return site.pages.find(p=>p.id==='leistungen')?.visible===false||!r.text?'':'<div class="seo-region" id="seoRegion"><p>'+esc(r.text)+'</p></div>'};
+function orgFor(site,contact={}){
+ const r=regional(site);
+ return {...org,...(r.region?{location:{'@type':'Place',name:r.region}}:{}),...(r.areas.length?{areaServed:r.areas.map(name=>({'@type':'Place',name}))}:{}),...(contact.email?{email:contact.email}:{}),...(contact.phone?{telephone:contact.phone}:{})};
+}
+function audit(site,projects){
+ const visible=projects.filter(p=>isVisible(p,site)), rows=[{kind:'home',name:'Startseite',path:'',meta:homeMeta(site),object:site}];
+ for(const c of categories(site,visible))rows.push({kind:'category',name:c.name,path:cpath(c),meta:catMeta(c),object:c});
+ for(const p of visible)rows.push({kind:'project',name:p.title,path:ppath(p),meta:projectMeta(p),object:p});
+ const count=(key,value)=>rows.filter(r=>compact(r.meta[key]).toLowerCase()===compact(value).toLowerCase()).length;
+ return rows.map(r=>({...r,issues:[...(r.meta.index===false?['Noindex']:[]),...(r.meta.title.length>65?['Titel lang']:[]),...(r.meta.description.length<60?['Beschreibung kurz']:r.meta.description.length>165?['Beschreibung lang']:[]),...(count('title',r.meta.title)>1?['Titel doppelt']:[]),...(count('description',r.meta.description)>1?['Beschreibung doppelt']:[]),...(rows.filter(v=>v.path===r.path).length>1?['URL doppelt']:[])],missingAlt:r.kind==='project'?r.object.images.filter(src=>!compact(r.object.imageAlt?.[src])).length:0}));
+}
 function img(p,src,{thumb=false,interactive=false,prefix=''}={}){
  const m=p.imageInfo?.[src];const path=thumb&&m?.thumb?'thumbs/'+src:src;
  return '<img src="'+esc(prefix+safePath(path))+'" alt="'+esc(alt(p,src))+'" loading="lazy" decoding="async"'+(m?.width&&m?.height?' width="'+Number(thumb&&m.thumb?m.thumbWidth:m.width)+'" height="'+Number(thumb&&m.thumb?m.thumbHeight:m.height)+'"':'')+(interactive?' tabindex="0" role="button" aria-label="Foto vergrössern"':'')+'/>';
@@ -39,8 +53,8 @@ function legalPage(site={}){
  return '<!doctype html><html lang="de-CH"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Impressum, Datenschutz und AGB | seislerART</title><meta name="robots" content="noindex,follow"><link rel="canonical" href="'+domain+'rechtliches.html"><link rel="icon" href="icon-website-32.png"><style> *{box-sizing:border-box}body{margin:0;background:#f7f5f0;color:#303530;font:16px/1.65 system-ui,sans-serif}header,footer{padding:20px max(5%,calc((100% - 950px)/2));display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;background:#e4e9e0}header img{width:170px;max-width:100%;height:auto}a{color:#435b40;text-underline-offset:3px;overflow-wrap:anywhere}main{max-width:950px;margin:auto;padding:32px 5% 60px}h1{font-size:clamp(28px,5vw,42px);margin:0 0 22px}nav{display:flex;gap:12px 24px;flex-wrap:wrap;padding:0 0 22px;border-bottom:1px solid #ccd4c8}section{scroll-margin-top:18px;background:#fff;border:1px solid #e0e3dc;padding:clamp(18px,4vw,36px);margin:24px 0;border-radius:12px}h2{color:#435b40;font-size:28px;margin:0 0 18px}h3{font-size:18px;margin:0 0 8px}.legal-block{margin:0 0 16px}.legal-block:last-child{margin-bottom:0}button{font:inherit;padding:9px 16px;border:1px solid #526c50;background:#fff;color:#303530;border-radius:6px;cursor:pointer}</style></head><body><header><a href="./"><img src="site-0.png" alt="seislerART"></a><a href="./">Zur Startseite</a></header><main><h1>Rechtliches</h1><nav aria-label="Rechtliche Informationen">'+Object.entries(legalNames).map(([id,n])=>'<a href="#'+id+'">'+n+'</a>').join('')+'<a href="#einstellungen">Datenschutz-Einstellungen</a></nav>'+Object.entries(legalNames).map(([id,n])=>'<section id="'+id+'"><h2>'+n+'</h2>'+legalText(data[id]||legalDefaults[id])+'</section>').join('')+'<section id="einstellungen"><h2>Datenschutz-Einstellungen</h2><p>Entscheiden Sie, ob die freiwillige Besucherstatistik aktiviert werden soll.</p><button type="button" data-privacy-settings>Auswahl ändern</button><p data-privacy-status role="status">Die Statistik ist ohne Zustimmung deaktiviert.</p></section></main><footer>© seislerART '+legalLinks()+'</footer><script defer src="analytics.js?v=75"></script></body></html>';
 }
 
-function page(meta,url,image,schema,body){
- return '<!doctype html><html lang="de-CH"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">'+metadata(meta,url,image,{'@context':'https://schema.org','@graph':[org,...schema]})+'<link rel="icon" href="../../icon-website-32.png"><link rel="stylesheet" href="../../seo-pages.css"></head><body><header><a href="../../"><img width="190" src="../../site-0.png" alt="seislerART"></a><nav><a href="../../#leistungen">Dienstleistungen</a><a href="../../#projekte">Projekte</a><a href="../../#kontakt">Kontakt</a></nav></header><main>'+body+'</main><footer style="flex-wrap:wrap;gap:12px">© seislerART <a href="../../#kontakt">Kontakt</a>'+legalLinks("../../")+'</footer><script defer src="../../analytics.js?v=75"></script></body></html>';
+function page(meta,url,image,schema,body,organization=org){
+ return '<!doctype html><html lang="de-CH"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">'+metadata(meta,url,image,{'@context':'https://schema.org','@graph':[organization,...schema]})+'<link rel="icon" href="../../icon-website-32.png"><link rel="stylesheet" href="../../seo-pages.css"></head><body><header><a href="../../"><img width="190" src="../../site-0.png" alt="seislerART"></a><nav><a href="../../#leistungen">Dienstleistungen</a><a href="../../#projekte">Projekte</a><a href="../../#kontakt">Kontakt</a></nav></header><main>'+body+'</main><footer style="flex-wrap:wrap;gap:12px">© seislerART <a href="../../#kontakt">Kontakt</a>'+legalLinks("../../")+'</footer><script defer src="../../analytics.js?v=75"></script></body></html>';
 }
 function categories(site,projects){
  return [...site.categories,...[...new Set(projects.map(p=>p.category))].filter(name=>!site.categories.some(c=>c.name===name)).map(name=>({name}))].filter(c=>c.visible!==false&&projects.some(p=>p.category===c.name));
@@ -50,23 +64,23 @@ function card(p,labels){
 }
 function generate({index,site,projects,hero,contact}){
  const visible=projects.filter(p=>isVisible(p,site)).sort((a,b)=>Number(!!b.featured)-Number(!!a.featured));
- const cats=categories(site,visible), files={}, paths=[], urls=[domain], used=new Set();
+ const cats=categories(site,visible), files={}, paths=[], urls=[{url:domain,images:[hero.image,...visible.flatMap(p=>p.images)]}], used=new Set(),organization=orgFor(site,contact);
  const claim=path=>{if(used.has(path))throw Error('SEO: doppelte Seitenadresse '+path);used.add(path)};
- const put=(path,html,include)=>{claim(path);files[path+'index.html']=html;paths.push(path+'index.html');if(include)urls.push(domain+path)};
+ const put=(path,html,include,images=[])=>{claim(path);files[path+'index.html']=html;paths.push(path+'index.html');if(include)urls.push({url:domain+path,images})};
  for(const c of cats){
  const path=cpath(c),url=domain+path,m=catMeta(c),ps=visible.filter(p=>p.category===c.name);
  const body='<section><p class="eyebrow"><a href="../../#projekte">Projekte</a> / '+esc(c.name)+'</p><h1>'+esc(c.name)+'</h1>'+(c.text?'<p>'+esc(c.text)+'</p>':'')+'<div class="gallery">'+ps.map(p=>'<a class="tile" href="../../'+ppath(p)+'">'+(p.images[0]?img(p,p.images[0],{thumb:true,prefix:'../../'}):'')+'<h2>'+esc(p.title)+'</h2><p>'+esc(summary(p.description))+'</p></a>').join('')+'</div><a class="button" href="../../#kontakt">Kontakt aufnehmen</a></section>';
- put(path,page(m,url,ps[0]?.images[0],[breadcrumb(c.name,url),{'@type':'CollectionPage',name:c.name,url,description:m.description}],body),m.index);
+ put(path,page(m,url,ps[0]?.images[0],[breadcrumb(c.name,url),{'@type':'CollectionPage',name:c.name,url,description:m.description,isPartOf:{'@id':domain+'#website'}}],body,organization),m.index,ps.flatMap(p=>p.images));
  }
  for(const p of visible){
  const path=ppath(p),url=domain+path,m=projectMeta(p),c=cats.find(c=>c.name===p.category);
  const body='<section><p class="eyebrow"><a href="../../#projekte">Projekte</a>'+(c?' / <a href="../../'+cpath(c)+'">'+esc(c.name)+'</a>':'')+'</p><h1>'+esc(p.title)+'</h1><p class="description">'+esc(p.description)+'</p><div class="photos">'+p.images.map(src=>'<a href="../../'+esc(safePath(src))+'">'+img(p,src,{prefix:'../../'})+'</a>').join('')+'</div><a class="button" href="../../#kontakt">Kontakt aufnehmen</a><p><a href="../../#projekte">← Weitere Projekte</a></p></section>';
- put(path,page(m,url,p.images[0],[breadcrumb(p.title,url,c),{'@type':'WebPage',name:p.title,url,description:m.description,image:p.images.map(v=>domain+safePath(v)),publisher:{'@id':org['@id']}}],body),m.index);
+ put(path,page(m,url,p.images[0],[breadcrumb(p.title,url,c),{'@type':'WebPage',name:p.title,url,description:m.description,image:p.images.map(v=>domain+safePath(v)),publisher:{'@id':org['@id']},isPartOf:{'@id':domain+'#website'}}],body,organization),m.index,p.images);
  }
- const homeMeta={title:compact(site.seo?.title)||defaults.title,description:compact(site.seo?.description)||defaults.description};
- const orgDetails={...org,...(contact.email?{email:contact.email}:{}),...(contact.phone?{telephone:contact.phone}:{})};
- const schema={'@context':'https://schema.org','@graph':[orgDetails,{'@type':'WebSite',name:'seislerART',url:domain,inLanguage:'de-CH',publisher:{'@id':org['@id']}},...(site.pages.find(p=>p.id==='leistungen')?.visible===false?[]:site.services.map(s=>({'@type':'Service',name:s.title,description:s.text,provider:{'@id':org['@id']}})))]};
- const block=metadata(homeMeta,domain,hero.image,schema);
+ const home=homeMeta(site);
+ const orgDetails=organization;
+ const schema={'@context':'https://schema.org','@graph':[orgDetails,{'@type':'WebSite','@id':domain+'#website',name:'seislerART',url:domain,inLanguage:'de-CH',publisher:{'@id':org['@id']}},...(site.pages.find(p=>p.id==='leistungen')?.visible===false?[]:site.services.map(s=>({'@type':'Service',name:s.title,description:s.text,provider:{'@id':org['@id']}})))]};
+ const block=metadata(home,domain,hero.image,schema);
  if(index.includes('<!-- SEO:BEGIN -->'))index=index.replace(/<!-- SEO:BEGIN -->[\s\S]*?<!-- SEO:END -->/,()=>block);
  else index=index.replace(/<title>[\s\S]*?<\/title>/,()=>block).replace(/<meta content="[^"]*" name="description"\/>/,'');
  const links='<nav class="seo-category-links" aria-label="Projektkategorien">'+cats.map(c=>'<a href="'+cpath(c)+'">'+esc(c.name)+'</a>').join('')+'</nav>';
@@ -78,14 +92,18 @@ function generate({index,site,projects,hero,contact}){
  index=index.replace(/(<section class="hero"><div><p class="eyebrow">)[\s\S]*?(<\/p><h1>)/,(_,a,b)=>a+esc(site.hero.eyebrow)+b)
  .replace(/(<\/h1><p>)[\s\S]*?(<\/p><a class="button" href="#projekte">)/,(_,a,b)=>a+esc(site.hero.text)+b)
  .replace(/(<section class="hero">[\s\S]*?<\/div><img )[^>]+>/,(_,a)=>a+'alt="seislerART – Titelbild" src="'+esc(safePath(hero.image))+'" fetchpriority="high"/>');
- index=index.replace(/(<div class="services">)[\s\S]*?(<\/div><\/section>)/,(_,a,b)=>a+site.services.map(s=>'<article><h3>'+esc(s.title)+'</h3><p>'+esc(s.text)+'</p></article>').join('')+b);
+ index=index.replace(/(<div class="services">)[\s\S]*?(<\/div>)(?=<!-- SEO:REGION -->|<\/section>)/,(_,a,b)=>a+site.services.map(s=>'<article><h3>'+esc(s.title)+'</h3><p>'+esc(s.text)+'</p></article>').join('')+b);
+ // Regional copy is visible to visitors and crawlers; it is not hidden keyword text.
+ const regionalBlock='<!-- SEO:REGION -->'+regionMarkup(site)+'<!-- SEO:REGION-END -->';
+ if(index.includes('<!-- SEO:REGION -->'))index=index.replace(/<!-- SEO:REGION -->[\s\S]*?<!-- SEO:REGION-END -->/,()=>regionalBlock);
+ else index=index.replace(/(<div class="services">[\s\S]*?<\/div>)(<\/section>)/,(_,a,b)=>a+regionalBlock+b);
  const h=site.hero.heading;if(h!=='Aus Ideen\nentstehen Unikate.')index=index.replace(/(<section class="hero">[\s\S]*?<h1>)[\s\S]*?<\/h1>/,(_,a)=>a+esc(h).replace(/\n/g,'<br>')+'</h1>');
  else index=index.replace(/(<section class="hero">[\s\S]*?<h1>)[\s\S]*?<\/h1>/,(_,a)=>a+'Aus Ideen<br/>entstehen <em>Unikate.</em></h1>');
  files['rechtliches.html']=legalPage(site);files['index.html']=index;files['robots.txt']='User-agent: *\nAllow: /\n\nSitemap: '+domain+'sitemap.xml\n';
- files['sitemap.xml']='<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'+urls.map(u=>'  <url><loc>'+esc(u)+'</loc></url>').join('\n')+'\n</urlset>\n';
+ files['sitemap.xml']='<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">\n'+urls.map(u=>'  <url><loc>'+esc(u.url)+'</loc>'+[...new Set(u.images.filter(Boolean))].map(src=>'\n    <image:image><image:loc>'+esc(domain+safePath(src))+'</image:loc></image:image>').join('')+'\n  </url>').join('\n')+'\n</urlset>\n';
  files['seo-generated.json']=JSON.stringify(paths.sort(),null,2)+'\n';
  return files;
 }
-const api={legalDefaults,legalPage,defaults,slug,projectSlug,catSlug,ppath,cpath,isVisible,projectMeta,catMeta,alt,img,generate};
+const api={homeMeta,regional,audit,legalDefaults,legalPage,defaults,slug,projectSlug,catSlug,ppath,cpath,isVisible,projectMeta,catMeta,alt,img,generate};
 if(typeof module!=='undefined')module.exports=api;else root.SeislerSEO=api;
 })(typeof window!=='undefined'?window:globalThis);

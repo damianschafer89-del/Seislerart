@@ -9,16 +9,26 @@ $('showPreview').onclick=()=>{$('fullDialog').showModal();fullPreview(1440)};$('
 
 function seoControls(el,obj,kind,change){
  obj.seo ||= {};
- const fields=kind==='home'?['title','description']:['slug','title','description'];
+ const fields=kind==='home'?['title','description','focus']:['slug','title','description','focus'];
  const preview=document.createElement('div');preview.className='seoPreview';
- const getMeta=()=>kind==='home'?{title:obj.seo.title||SeislerSEO.defaults.title,description:obj.seo.description||SeislerSEO.defaults.description}:kind==='project'?SeislerSEO.projectMeta(obj):SeislerSEO.catMeta(obj);
+ const getMeta=()=>kind==='home'?SeislerSEO.homeMeta(obj):kind==='project'?SeislerSEO.projectMeta(obj):SeislerSEO.catMeta(obj);
  const getPath=()=>kind==='home'?'':kind==='project'?SeislerSEO.ppath(obj):SeislerSEO.cpath(obj);
  function update(){const m=getMeta();preview.replaceChildren(text('small','https://seislerart.ch/'+getPath()),text('strong',m.title),text('span',m.description),text('small','Titel: '+m.title.length+' Zeichen · Beschreibung: '+m.description.length+' Zeichen'))}
- for(const k of fields){const l=text('label',({title:'SEO-Titel (leer = automatisch)',description:'Meta-Beschreibung (leer = automatisch)',slug:'URL-Name (bei Änderungen ändert sich der Link)'})[k]);l.className='seoField';const i=document.createElement(k==='description'?'textarea':'input');i.value=obj.seo[k]||'';i.placeholder=k==='slug'?getPath().split('/')[1]:getMeta()[k]||'';i.oninput=()=>{obj.seo[k]=i.value;update();change()};l.append(i);el.append(l)}
+ for(const k of fields){const l=text('label',({title:'SEO-Titel (leer = automatisch)',description:'Meta-Beschreibung (leer = automatisch)',slug:'URL-Name (bei Änderungen ändert sich der Link)',focus:'Ziel-Suchbegriffe (redaktionelle Planung, kein Meta-Keywords-Tag)'})[k]);l.className='seoField';const i=document.createElement(k==='description'?'textarea':'input');i.value=obj.seo[k]||'';i.placeholder=k==='slug'?getPath().split('/')[1]:getMeta()[k]||'';i.oninput=()=>{obj.seo[k]=i.value;update();change()};l.append(i);el.append(l)}
  if(kind!=='home'){const l=text('label','Für Suchmaschinen indexierbar '),b=document.createElement('input');b.type='checkbox';b.checked=obj.seo.index!==false;b.onchange=()=>{obj.seo.index=b.checked;change()};l.append(b);el.append(l)}
  el.append(text('small','Google-Suchvorschau (tatsächliche Anzeige kann abweichen)'),preview);update();return update
 }
-function rebuildSEOHome(){const el=$('seoHome');if(!el)return;el.replaceChildren(text('h3','Startseite – SEO'));seoControls(el,site,'home',siteDirty);el.append(text('p','Sitemap und statische Projektseiten werden bei jeder Veröffentlichung automatisch aktualisiert. Ausgeblendete Projekte werden von den generierten Seiten entfernt.'))}
+function rebuildSEOHome(){const el=$('seoHome');if(!el)return;el.replaceChildren(text('h3','Startseite – SEO'));seoControls(el,site,'home',siteDirty);el.append(text('p','Sitemap inklusive Originalbildern und statische Projektseiten werden bei jeder Veröffentlichung automatisch aktualisiert. Ausgeblendete Projekte werden von den generierten Seiten entfernt.'));
+ const regionalPanel=document.createElement('article');regionalPanel.append(text('h3','Regionale Suchmaschinenoptimierung'));
+ field(regionalPanel,'Standort / Region (strukturierte Daten)',site.seo,'region');
+ const l=text('label','Tatsächlich bediente Gebiete (durch Kommas getrennt)'),i=document.createElement('input');i.value=(site.seo.areas||[]).join(', ');i.oninput=()=>{site.seo.areas=i.value.split(',').map(x=>x.trim()).filter(Boolean);siteDirty()};l.append(i);regionalPanel.append(l);
+ field(regionalPanel,'Regionaler Text (sichtbar unter Dienstleistungen)',site.seo,'regionalText',true);
+ regionalPanel.append(text('small','Nur zutreffende Regionen und Leistungen angeben. Suchbegriffe natürlich im Seitentext verwenden.'));
+ el.append(regionalPanel);
+ const auditPanel=document.createElement('article'), list=document.createElement('div');list.className='seoAudit';
+ const refresh=()=>{const rows=SeislerSEO.audit(site,projects);list.replaceChildren();const indexed=rows.filter(r=>r.meta.index!==false).length;list.append(text('strong',indexed+' indexierbare Seiten geplant · '+rows.reduce((n,r)=>n+r.missingAlt,0)+' Bildbeschreibungen zur individuellen Ergänzung'));for(const r of rows){const item=document.createElement('article');const url=text('small','https://seislerart.ch/'+r.path);item.append(text('strong',r.name),url,text('small',r.meta.title),text('small',r.meta.description));const issues=[...r.issues,...(r.missingAlt?[r.missingAlt+' Fotos verwenden Projekttitel als Alt-Text']:[])];const status=text('small',issues.length?issues.join(' · '):'Keine Auffälligkeit im lokalen Check');status.className=issues.length?'warn':'ok';item.append(status);if(r.kind==='project')item.append(button('Projekt bearbeiten',()=>open(r.object)));list.append(item)}};
+ auditPanel.append(text('h3','SEO-Übersicht'),text('small','Lokaler Check der Entwürfe, keine Live-Rankingdaten. Zeichenlängen sind Richtwerte.'),button('Übersicht aktualisieren',refresh),list);refresh();el.append(auditPanel);
+ const links=document.createElement('p');for(const [label,href] of [['Google Search Console','https://search.google.com/search-console'],['Sitemap öffnen','https://seislerart.ch/sitemap.xml'],['Robots.txt öffnen','https://seislerart.ch/robots.txt']]){const a=text('a',label);a.href=href;a.target='_blank';a.rel='noopener noreferrer';links.append(a,document.createTextNode(' · '))}el.append(links)}
 function categorySEO(el,c){c.seo ||= {};if(!c.seo.slug)c.seo.slug=SeislerSEO.catSlug(c);const d=document.createElement('details');d.append(text('summary','SEO & Google'));seoControls(d,c,'category',siteDirty);el.append(d)}
 let updateProjectSEO=()=>{};
 function rebuildSEOProject(){const el=$('seoProject');el.replaceChildren();updateProjectSEO=seoControls(el,draft,'project',()=>{});}
