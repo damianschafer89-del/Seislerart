@@ -51,7 +51,9 @@
       "text": "Personalisierte Lasergravuren, Beschriftungen und Laserschnitte auf unterschiedlichen Materialien. Beispiele für individuelle Geschenke, Werkzeuge und Kennzeichnungsschilder aus Wünnewil im Sensebezirk.",
       "visible": true,
       "seo": {
-        "slug": "laser-gravur"
+        "slug": "laser-gravur",
+        "title": "Lasergravur & personalisierte Geschenke | seislerART Wünnewil",
+        "focus": "Lasergravur, personalisierte Geschenke, Werkzeugbeschriftung, Laserschneiden"
       }
     },
     {
@@ -59,7 +61,9 @@
       "text": "Individuelle Möbel und Wohnaccessoires aus Holz und Metall. Eine Auswahl bisheriger Arbeiten von seislerART in Wünnewil.",
       "visible": true,
       "seo": {
-        "slug": "moebel-wohnen"
+        "slug": "moebel-wohnen",
+        "title": "Individuelle Möbel aus Holz & Metall | seislerART Wünnewil",
+        "focus": "individuelle Möbel, Holzmöbel, Stahlgestell, Wohnaccessoires"
       }
     },
     {
@@ -67,7 +71,9 @@
       "text": "Individuelle Leuchten und Lichtakzente – ausgewählte Designarbeiten von seislerART.",
       "visible": true,
       "seo": {
-        "slug": "licht-design"
+        "slug": "licht-design",
+        "title": "Individuelle Leuchten & Lichtdesign | seislerART Wünnewil",
+        "focus": "Leuchten, Pendelleuchten, Lichtdesign"
       }
     },
     {
@@ -75,7 +81,9 @@
       "text": "Gartenobjekte, Schilder und kreative Metallarbeiten mit regionalem Bezug zum Sensebezirk.",
       "visible": true,
       "seo": {
-        "slug": "garten-metall"
+        "slug": "garten-metall",
+        "title": "Gartenobjekte & Metallarbeiten | seislerART Sensebezirk",
+        "focus": "Gartenstelen, Metallarbeiten, Gartenobjekte, Stahlschilder"
       }
     },
     {
@@ -83,7 +91,9 @@
       "text": "Individuelle Einzelstücke aus Holz und Metall, von der Idee bis zur Umsetzung.",
       "visible": true,
       "seo": {
-        "slug": "individuelle-projekte"
+        "slug": "individuelle-projekte",
+        "title": "Individuelle Einzelanfertigungen | seislerART Wünnewil",
+        "focus": "Einzelanfertigung, Holz und Metall, individuelles Projekt"
       }
     }
   ],
@@ -101,7 +111,15 @@
     "waText": "Nachricht schreiben"
   },
   "seo": {
-    "title": "seislerART – Lasergravur & Handwerk im Sensebezirk",
-    "description": "Individuelle Lasergravuren, personalisierte Geschenke, Holz- und Metallarbeiten aus Wünnewil im Kanton Freiburg. Persönliche Einzelstücke nach Wunsch."
+    "title": "Lasergravur & individuelle Einzelstücke | seislerART Wünnewil",
+    "description": "Personalisierte Lasergravuren, Geschenke und individuelle Holz- und Metallarbeiten aus Wünnewil im Sensebezirk, Kanton Freiburg. Projekt nach Wunsch anfragen.",
+    "focus": "Lasergravur Wünnewil, personalisierte Geschenke Sensebezirk, Holz- und Metallarbeiten Freiburg",
+    "region": "Wünnewil im Sensebezirk, Kanton Freiburg",
+    "areas": [
+      "Wünnewil",
+      "Sensebezirk",
+      "Kanton Freiburg"
+    ],
+    "regionalText": "In Wünnewil im Sensebezirk (Kanton Freiburg) entstehen individuelle Lasergravuren, personalisierte Geschenke sowie Einzelstücke aus Holz und Metall. Ob persönliche Gravur, Beschriftung oder individuelle Gestaltung: Entdecke bisherige Projekte und frage dein eigenes Vorhaben an."
   }
 }
